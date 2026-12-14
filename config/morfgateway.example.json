@@ -1,0 +1,27 @@
+{
+  "_comment": "Configuration morfGateway. Copier en 'morfgateway.json' et adapter. Le service la lit via --config, ou la cherche dans le dossier courant, a cote du binaire, ou dans /etc/morfsystem/morfgateway/.",
+
+  "app_name": "morfGateway",
+
+  "_comment_port": "8795 : port reserve dans 'ports.allocations' de morfTools/ecosystem.json. Ne jamais le changer sans changer le registre ('morf doctor' echoue sinon).",
+  "http_port": 8795,
+  "bind_address": "0.0.0.0",
+
+  "beacon": {
+    "_comment": "Annonce de presence sur le LAN (protocole morfBeacon, port du parc). La passerelle ECOUTE aussi ce port pour decouvrir les autres services.",
+    "enabled": true,
+    "udp_port": 45454,
+    "interval_ms": 15000
+  },
+
+  "discovery": {
+    "_comment": "Un service sans annonce depuis ttl_s secondes est donne hors ligne (4 battements a 15 s).",
+    "ttl_s": 60
+  },
+
+  "relay": {
+    "_comment": "Relais GET en lecture seule vers les services decouverts. timeout_ms : delai total d'une requete ; max_bytes : taille maximale d'une reponse relayee (tenue en memoire).",
+    "timeout_ms": 30000,
+    "max_bytes": 67108864
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "project": { "id": "morfGateway", "type": "service" },
+  "packaging": { "provider": "none", "targets": {} }
+}
