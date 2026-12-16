@@ -10,7 +10,7 @@
 
 **morfGateway relays, read-only, the data of the morfSystem services it discovers by capability.**
 
-A client (Sillage Desktop, for instance) asks for "the provider of `photo_library`" instead of knowing
+A client application asks for "the provider of `photo_library`" instead of knowing
 morfPhoto's address. The gateway listens to morfBeacon announcements, keeps the list of services seen on
 the LAN and relays `GET` requests. No business logic, no copy of the data, no mandatory dependency:
 without it, its clients carry on with their local sources.

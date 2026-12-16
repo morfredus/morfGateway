@@ -41,7 +41,7 @@ reste listé (`online: false`) mais n'est jamais relayé (`404 service_not_found
 
 ## Ce que la passerelle ne fait pas
 
-Pas de métier (elle ne connaît pas Sillage ni les photos), pas d'écriture, pas de cache, pas de
+Pas de métier (elle ne connaît aucun client ni les photos), pas d'écriture, pas de cache, pas de
 stockage : la donnée reste chez son propriétaire. Elle n'est ni obligatoire ni centrale : un client
 qui la perd retombe sur ses sources locales.
 

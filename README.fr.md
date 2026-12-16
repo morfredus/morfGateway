@@ -10,7 +10,7 @@
 
 **morfGateway relaie, en lecture seule, les données des services du parc morfSystem qu'il découvre par capacité.**
 
-Un client (Sillage Desktop par exemple) lui demande « donne-moi le fournisseur de `photo_library` » au lieu
+Une application cliente lui demande « donne-moi le fournisseur de `photo_library` » au lieu
 de connaître l'adresse de morfPhoto. La passerelle écoute les annonces morfBeacon, tient la liste des
 services vus sur le LAN et relaie les `GET`. Aucune logique métier, aucune copie des données, aucune
 dépendance obligatoire : sans elle, ses clients continuent avec leurs sources locales.
