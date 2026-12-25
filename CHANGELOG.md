@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 Versions 0.x are test builds: each iteration under test bumps the patch number
 (0.1.0, 0.1.1, ...) so the running build is identifiable.
 
+## [0.1.2] - 2026-12-25
+
+### Fixed
+
+- morfBeacon 0.9.1: a service moved to another port returns to its preferred port once it is free.
+
 ## [0.1.1] - 2026-12-24
 
 ### Changed
